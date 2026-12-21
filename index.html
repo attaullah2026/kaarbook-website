@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KaarBook: ERP for textile dyeing and processing mills</title>
+<meta name="description" content="KaarBook reads your purchase orders, gate passes and challans for you. Your staff check and approve instead of typing. English and Urdu, on computer or phone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#1b2430; --muted:#5b6675; --brand:#0f5c8c; --brand-dark:#0a4467; --accent:#e8f2f9; --line:#e3e8ee; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; color:var(--ink); line-height:1.6; background:#fff; }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+  header.top { border-bottom:1px solid var(--line); }
+  header.top .wrap { display:flex; align-items:center; justify-content:space-between; height:64px; }
+  .logo { font-weight:800; font-size:22px; color:var(--brand); text-decoration:none; letter-spacing:-0.5px; }
+  .logo span { color:var(--ink); }
+  .nav a { color:var(--muted); text-decoration:none; margin-left:20px; font-size:15px; }
+  .nav a:hover { color:var(--brand); }
+  .hero { background:linear-gradient(180deg,var(--accent),#fff); padding:72px 0 64px; text-align:center; }
+  h1 { font-size:42px; line-height:1.15; margin:0 0 12px; letter-spacing:-1px; }
+  .urdu { font-family:"Noto Nastaliq Urdu",serif; direction:rtl; color:var(--brand-dark); font-size:20px; line-height:2.2; margin:0 0 12px; }
+  .lead { font-size:19px; color:var(--muted); max-width:680px; margin:0 auto 28px; }
+  .btn { display:inline-block; background:var(--brand); color:#fff; text-decoration:none; padding:13px 26px; border-radius:8px; font-weight:600; }
+  .btn:hover { background:var(--brand-dark); }
+  section { padding:60px 0; }
+  section.alt { background:#f7f9fb; }
+  h2 { font-size:30px; margin:0 0 24px; letter-spacing:-0.5px; text-align:center; }
+  .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .grid2 { display:grid; grid-template-columns:repeat(2,1fr); gap:16px 28px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:22px; }
+  .card h3 { margin:0 0 8px; font-size:18px; }
+  .card p { margin:0; color:var(--muted); }
+  .num { display:inline-flex; width:32px; height:32px; border-radius:50%; background:var(--brand); color:#fff; align-items:center; justify-content:center; font-weight:700; margin-bottom:10px; }
+  .feat { padding:6px 0; }
+  .feat b { color:var(--ink); }
+  .feat { color:var(--muted); }
+  .center { text-align:center; }
+  .trial { background:var(--brand); color:#fff; text-align:center; }
+  .trial h2 { color:#fff; }
+  .trial p { max-width:640px; margin:0 auto 26px; color:#dcebf5; font-size:18px; }
+  .trial .btn { background:#fff; color:var(--brand); }
+  .about p { max-width:700px; margin:0 auto; text-align:center; color:var(--muted); font-size:17px; }
+  .faq { max-width:760px; margin:0 auto; }
+  .faq h3 { font-size:17px; margin:22px 0 4px; }
+  .faq p { margin:0; color:var(--muted); }
+  footer { border-top:1px solid var(--line); padding:28px 0; color:var(--muted); font-size:14px; text-align:center; }
+  footer a { color:var(--brand); }
+  @media (max-width:760px) {
+    h1 { font-size:30px; }
+    .lead { font-size:17px; }
+    .grid3, .grid2 { grid-template-columns:1fr; }
+    .nav { display:none; }
+    section { padding:44px 0; }
+    h2 { font-size:24px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">Kaar<span>Book</span></a>
+    <nav class="nav">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#trial">Free trial</a>
+      <a href="#faq">Questions</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>The ERP built for textile dyeing and processing mills</h1>
+    <p class="urdu" lang="ur">ڈائنگ اور پروسیسنگ ملز کے لیے بنایا گیا سافٹ ویئر</p>
+    <p class="lead">KaarBook reads your purchase orders, gate passes and challans for you. Your staff check and approve instead of typing. English and Urdu, on computer or phone.</p>
+    <a class="btn" href="mailto:info@kaarbook.com?subject=KaarBook%20demo">Book a free demo</a>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Too much typing, too many registers</h2>
+    <div class="grid3">
+      <div class="card"><h3>Retyping every PO</h3><p>Purchase orders arrive as PDFs and scans, and someone retypes them into a register or Excel.</p></div>
+      <div class="card"><h3>Scattered records</h3><p>Greige receipts, batches, stages, QC and challans live in different books, so nobody sees the full picture of an order.</p></div>
+      <div class="card"><h3>Late or wrong bills</h3><p>Bills go out late or with the wrong rate because the PO rate never reached accounts.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="how">
+  <div class="wrap">
+    <h2>The software does the typing. Your people approve.</h2>
+    <div class="grid3">
+      <div class="card"><div class="num">1</div><h3>Drop in the document</h3><p>Upload or email a PO, gate pass or delivery challan, including PDFs and photos.</p></div>
+      <div class="card"><div class="num">2</div><h3>KaarBook reads it</h3><p>Customer, fabric, quality, quantity, rate and terms are filled in automatically.</p></div>
+      <div class="card"><div class="num">3</div><h3>A person approves</h3><p>Nothing enters your books without approval, and every change is recorded with who made it and when.</p></div>
+    </div>
+    <p class="urdu center" lang="ur" style="margin-top:24px">کمپیوٹر لکھتا ہے، آپ صرف منظور کرتے ہیں</p>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <h2>From greige to bill in one system</h2>
+    <div class="grid2">
+      <div class="feat"><b>Purchase orders:</b> reads PDF and scanned POs into priced job orders.</div>
+      <div class="feat"><b>Greige receiving:</b> gate entries and stock by customer and quality.</div>
+      <div class="feat"><b>Lab dips:</b> shade requests, submissions and approvals.</div>
+      <div class="feat"><b>Batch planning:</b> plan batches and follow every process stage on the floor.</div>
+      <div class="feat"><b>Quality control:</b> inspection results and finished rolls.</div>
+      <div class="feat"><b>Delivery challans:</b> dispatch against the job order.</div>
+      <div class="feat"><b>Billing and receivables:</b> bills at the PO rate, payments, and who owes what.</div>
+      <div class="feat"><b>Marketing:</b> customers, quotations and complaints in one place.</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Made for Pakistani processing units</h2>
+    <div class="grid3">
+      <div class="card"><h3>Built for dyeing and finishing</h3><p>Commission processing and own fabric, polyester and blends.</p></div>
+      <div class="card"><h3>Urdu for the floor</h3><p>Simple Urdu screens for gate, store and floor staff, included in the trial. English for the office.</p></div>
+      <div class="card"><h3>Works on a phone</h3><p>Supervisors can update a batch from the floor.</p></div>
+      <div class="card"><h3>Your data stays yours</h3><p>Separate and private for every company, backed up daily.</p></div>
+      <div class="card"><h3>Affordable</h3><p>A fraction of the cost and setup time of large ERP systems.</p></div>
+      <div class="card"><h3>Every change recorded</h3><p>A full history of who entered, changed or approved what.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="trial" id="trial">
+  <div class="wrap">
+    <h2>Try it in your mill, free</h2>
+    <p>We are taking a small number of processing units for a free trial. We set it up with your customers and qualities, train your staff, and adjust it to how your mill works.</p>
+    <a class="btn" href="mailto:info@kaarbook.com?subject=KaarBook%20trial">Apply for the free trial</a>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <h2>About KaarBook</h2>
+    <p>KaarBook is built by textile manufacturing people, not just software people. Our team has worked inside dyeing and finishing mills in Pakistan and in manufacturing operations in the United States, so we know the gate, the store, the dye house and the accounts office from the inside. We built KaarBook around how a processing unit actually runs: job orders, lab dips, batches, challans and bills. "Kaar" means work, and KaarBook is the book of your mill's work: in English and Urdu, in one place.</p>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap faq">
+    <h2>Questions</h2>
+    <h3>Do we need to install anything?</h3>
+    <p>No. KaarBook runs in a web browser on a computer or phone.</p>
+    <h3>Can my floor staff use it if they don't read English?</h3>
+    <p>Yes. Urdu screens for gate, store and floor staff are included in the trial.</p>
+    <h3>What if the software reads something wrong?</h3>
+    <p>Nothing is saved until a person checks and approves it, and every change is logged.</p>
+    <h3>Can we bring our current stock and customer balances?</h3>
+    <p>Yes. Opening stock and balances can be imported from Excel.</p>
+    <h3>Is our data shared with anyone?</h3>
+    <p>No. Each company's data is separate and private.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    KaarBook · ERP for textile processing · <a href="mailto:info@kaarbook.com">info@kaarbook.com</a> · Pakistan<br>
+    © 2026 KaarBook
+  </div>
+</footer>
+
+</body>
+</html>
