@@ -1,0 +1,30 @@
+# Keeps the KaarBook demo (demo.kaarbook.com) awake.
+#
+# The demo runs on Render's free plan, which puts it to sleep after 15 minutes without
+# visitors; the next visitor then waits up to a minute while it wakes. This job visits
+# the demo's health page every 10 minutes so it stays awake.
+#
+# Free: this repository is public, and GitHub Actions is free for public repositories.
+# Render's free plan gives 750 hours a month, enough for one server awake all month.
+# GitHub runs scheduled jobs on a best-effort basis (sometimes a few minutes late), and
+# pauses them after 60 days without any change to this repository: re-enable it under
+# Actions > Keep the demo awake if that happens.
+name: Keep the demo awake
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch: # a "Run workflow" button, to wake it by hand
+
+permissions: {}
+
+jobs:
+  visit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Visit the demo
+        run: |
+          # waking from sleep can take up to a minute, so allow time and retry
+          curl --silent --show-error --fail --max-time 90 --retry 3 --retry-delay 10 \
+            --retry-all-errors https://demo.kaarbook.com/api/health
