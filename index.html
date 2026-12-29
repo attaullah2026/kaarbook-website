@@ -3,13 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KaarBook: the ERP that does the typing, for Pakistani businesses</title>
-<meta name="description" content="KaarBook is an ERP for Pakistani manufacturers and businesses: sales, purchasing, accounts, FBR, payroll and more. It reads your documents for you; your staff check and approve. Industry modules, starting with textile dyeing and processing. English and Urdu, on computer or phone.">
+<title>KaarBook: the ERP that does the typing, for dyeing and finishing mills</title>
+<meta name="description" content="KaarBook is an ERP for textile dyeing, processing and finishing mills in Pakistan. It reads your purchase orders, challans and bills; your people check and approve. From greige to bill, with accounts, FBR and payroll, in English and Urdu.">
+<link rel="canonical" href="https://kaarbook.com/">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kaarbook.com/">
+<meta property="og:title" content="KaarBook: the ERP that does the typing">
+<meta property="og:description" content="For dyeing and finishing mills in Pakistan. From greige to bill, in English and Urdu.">
+<meta property="og:image" content="https://kaarbook.com/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
 <style>
-  :root { --ink:#1b2430; --muted:#5b6675; --brand:#0f5c8c; --brand-dark:#0a4467; --accent:#e8f2f9; --line:#e3e8ee; }
+  :root { --ink:#111827; --muted:#4b5563; --brand:#0a6fe0; --brand-dark:#075bbd; --accent:#eef5ff; --line:#e5e7eb; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; color:var(--ink); line-height:1.6; background:#fff; }
   .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
@@ -80,6 +92,52 @@
     section { padding:44px 0; }
     h2 { font-size:24px; }
   }
+  /* Second version: product pictures, phone menu, rounder shapes */
+  html { scroll-behavior:smooth; }
+  section[id] { scroll-margin-top:64px; }
+  img { max-width:100%; height:auto; display:block; }
+  header.top { position:sticky; top:0; z-index:10; background:rgba(255,255,255,.92); backdrop-filter:blur(12px); }
+  .btn { border-radius:999px; }
+  .card { border-radius:16px; }
+  h1 { font-size:54px; font-weight:700; max-width:800px; margin:0 auto 12px; text-wrap:balance; }
+  h2 { font-size:36px; line-height:1.2; text-wrap:balance; }
+  .hero { padding:76px 0 0; overflow:hidden; }
+  .hero .btns { margin-bottom:12px; }
+  .note { font-size:14px; color:var(--muted); margin:0; }
+  .shot { border-radius:14px; border:1px solid var(--line); box-shadow:0 24px 60px -20px rgba(15,40,80,.28); background:#fff; }
+  .hero .shot { margin:44px auto 0; border-radius:14px 14px 0 0; border-bottom:0; width:100%; }
+  .caption { font-size:13px; color:var(--muted); text-align:center; margin:12px 0 0; }
+  .show { display:grid; grid-template-columns:5fr 7fr; gap:48px; align-items:center; padding:36px 0; }
+  .show.flip { grid-template-columns:7fr 5fr; }
+  .show.flip > div { order:2; }
+  .show h3 { font-size:25px; line-height:1.25; margin:0 0 10px; letter-spacing:-0.4px; }
+  .show p { margin:0; color:var(--muted); font-size:17px; }
+  .show .phone { max-width:270px; margin:0 auto; border-radius:28px; }
+  .how-shot { margin-top:32px; }
+  .menu { display:none; }
+  .faq details { border-top:1px solid var(--line); padding:14px 0; }
+  .faq details p { margin-top:8px; }
+  .faq summary { font-weight:600; cursor:pointer; }
+  .app details { background:#fff; border:1px solid var(--line); border-radius:16px; padding:16px 22px; }
+  .app summary { font-weight:600; cursor:pointer; }
+  .app .device { margin:8px 0 6px; }
+  .app .grid2 { gap:16px; align-items:start; }
+  a:focus-visible, summary:focus-visible { outline:3px solid var(--brand); outline-offset:3px; }
+  @media (max-width:760px) {
+    h1 { font-size:36px; }
+    h2 { font-size:28px; }
+    .hero { padding-top:48px; }
+    .hero .shot { margin-top:32px; }
+    .show, .show.flip { grid-template-columns:1fr; gap:22px; padding:26px 0; }
+    .show.flip > div { order:0; }
+    .show h3 { font-size:22px; }
+    .menu { display:block; position:relative; }
+    .menu summary { list-style:none; cursor:pointer; padding:10px 0; font-weight:600; color:var(--brand); }
+    .menu summary::-webkit-details-marker { display:none; }
+    .menu nav { position:absolute; right:0; top:46px; width:220px; background:#fff; border:1px solid var(--line); border-radius:14px; box-shadow:0 16px 40px -12px rgba(15,40,80,.3); padding:8px; }
+    .menu nav a { display:block; padding:11px 12px; color:var(--ink); text-decoration:none; }
+  }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 </style>
 </head>
 <body>
@@ -96,18 +154,28 @@
       <a href="#faq">Questions</a>
       <a href="https://demo.kaarbook.com">Live demo</a>
     </nav>
+    <details class="menu"><summary>Menu</summary><nav onclick="this.parentNode.open=false">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#industries">Industries</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#app">Get the app</a>
+      <a href="#faq">Questions</a>
+      <a href="https://demo.kaarbook.com">Live demo</a>
+    </nav></details>
   </div>
 </header>
 
 <div class="hero">
   <div class="wrap">
-    <h1>The ERP that does the typing for you</h1>
+    <h1>The ERP that does the typing for your dyeing mill</h1>
     <p class="urdu" lang="ur">آپ کے کاروبار کا سارا کام، ایک ہی جگہ</p>
-    <p class="lead">Sales, purchasing, accounts, FBR, payroll and more for Pakistani businesses. KaarBook reads your purchase orders, bills and challans for you, and your staff check and approve instead of typing. Industry modules come on top, starting with textile dyeing and processing. English and Urdu, on computer or phone.</p>
-    <a class="btn" href="mailto:info@kaarbook.com?subject=KaarBook%20demo">Book a free demo</a>
-    <a class="btn ghost" href="https://demo.kaarbook.com">Try the live demo</a>
-    <p style="margin:18px 0 0">From Rs 15,000 a month, with every feature. <a href="#pricing" style="color:var(--brand)">See prices</a></p>
-    <p style="font-size:14px;color:var(--muted);margin-top:14px">The demo is an invented textile mill. It may take up to a minute to wake up.</p>
+    <p class="lead">KaarBook reads your purchase orders, challans and bills. Your people check and approve. From greige to bill, with accounts, FBR and payroll, in English and Urdu.</p>
+    <p class="btns"><a class="btn" href="mailto:sales@kaarbook.com?subject=KaarBook%20demo">Book a free demo</a>
+    <a class="btn ghost" href="https://demo.kaarbook.com">Try the live demo</a></p>
+    <p class="note">From Rs 15,000 a month, with every feature. <a href="#pricing" style="color:var(--brand)">See prices</a></p>
+    <p class="note">The live demo is an invented mill. It can take a minute to open.</p>
+    <img class="shot" src="img/home.webp" width="1800" height="1125" alt="KaarBook's Home screen, showing what needs attention in the mill today">
   </div>
 </div>
 
@@ -130,18 +198,43 @@
       <div class="card"><div class="num">2</div><h3>KaarBook reads it</h3><p>Customer or supplier, items, quantities, rates and terms are filled in automatically.</p></div>
       <div class="card"><div class="num">3</div><h3>A person approves</h3><p>Nothing enters your books without approval, and every change is recorded with who made it and when.</p></div>
     </div>
+    <img class="shot how-shot" src="img/document.webp" width="1800" height="992" loading="lazy" alt="A photo of a greige challan beside the details KaarBook read from it, waiting for approval">
     <p class="urdu center" lang="ur" style="margin-top:24px">کمپیوٹر لکھتا ہے، آپ صرف منظور کرتے ہیں</p>
   </div>
 </section>
 
-<section id="features">
+<section id="dyeing">
+  <div class="wrap">
+    <h2>Built around the dyeing floor</h2>
+    <p class="sub">For commission processing and own fabric: woven polyester and blends, dyeing and finishing.</p>
+    <div class="show">
+      <div><h3>See which orders will be late, before they are</h3><p>Every dyeing machine has its queue, with start and end times worked out from your own past lots. KaarBook can suggest an order with late lots first and light shades before dark. You decide.</p></div>
+      <img class="shot" src="img/dyeing-plan.webp" width="1400" height="957" loading="lazy" alt="The dyeing plan, with the lots waiting on each machine">
+    </div>
+    <div class="show flip">
+      <div><h3>Catch faults before your customer does</h3><p>Grade every roll with four-point inspection, and print the report for your customer. Set a shade limit in numbers (Delta E): a lot outside it passes only if someone accepts it, and their name is kept.</p></div>
+      <img class="shot" src="img/inspection.webp" width="1400" height="921" loading="lazy" alt="Four-point inspection of the rolls of a lot, with points and grades">
+    </div>
+    <div class="show">
+      <div><h3>Fewer "where is my order?" calls</h3><p>Send your customer a link. They follow the order on their phone, without an account or a password.</p></div>
+      <img class="shot phone" src="img/tracking.webp" width="600" height="1154" loading="lazy" alt="A customer's order tracking page on a phone">
+    </div>
+    <div class="show flip">
+      <div><h3>Know what each kg really costs</h3><p>Dyes, chemicals, gas, steam, power and water, set against the kg you dyed. See which jobs earn money and which ones lose it.</p></div>
+      <img class="shot" src="img/costs.webp" width="1400" height="614" loading="lazy" alt="Use and cost of gas, steam, power and water per kg dyed">
+    </div>
+    <p class="caption">All names and figures in these pictures are invented.</p>
+  </div>
+</section>
+
+<section class="alt" id="features">
   <div class="wrap">
     <h2>Everything a business runs on, in one system</h2>
     <p class="sub">The core of KaarBook, for every company whatever it makes or sells.</p>
     <div class="grid2">
-      <div class="feat"><b>Sales and customers:</b> customers, quotations, follow-ups and complaints in one place.</div>
+      <div class="feat"><b>Sales and customers:</b> quotations, follow-ups and complaints, with lowest rates that need approval and monthly volume discounts.</div>
       <div class="feat"><b>Purchasing:</b> purchase orders and supplier bills, read from the documents you receive.</div>
-      <div class="feat"><b>Accounts:</b> bills, payments, vouchers and books; who owes you and whom you owe.</div>
+      <div class="feat"><b>Accounts:</b> bills, payments, vouchers and books; who owes you, whom you owe, and your machinery with its depreciation.</div>
       <div class="feat"><b>Tax and FBR:</b> sales tax on bills and FBR Digital Invoicing.</div>
       <div class="feat"><b>Exports and currencies:</b> bills in dollars and other currencies, with daily exchange rates and exchange gain or loss.</div>
       <div class="feat"><b>People and pay:</b> workers, attendance and payroll, with minimum wage, EOBI, PESSI and salary tax kept up to date.</div>
@@ -153,7 +246,7 @@
   </div>
 </section>
 
-<section class="alt" id="industries">
+<section id="industries">
   <div class="wrap">
     <h2>Industry modules on top</h2>
     <p class="sub">Each industry works differently. An industry module adds the screens, records and reports that your kind of business needs, on top of the core.</p>
@@ -165,11 +258,11 @@
           <li>Greige receiving and stock by customer and quality</li>
           <li>Job orders read from customers' POs</li>
           <li>Lab dips, shades and recipes</li>
-          <li>Batch planning, machine board and every process stage</li>
-          <li>Quality checks and finished rolls</li>
-          <li>Chemical store and dyes</li>
+          <li>Dyeing plan by machine, and every process stage</li>
+          <li>Shade limits and four-point inspection</li>
+          <li>Dyes and chemicals by lot and expiry date</li>
           <li>Delivery challans and bills at the agreed rate</li>
-          <li>Batch costing and profit</li>
+          <li>Batch costing, utilities per kg and profit</li>
         </ul>
     </div>
     <div class="grid4">
@@ -182,7 +275,7 @@
   </div>
 </section>
 
-<section>
+<section class="alt">
   <div class="wrap">
     <h2>Made for Pakistani businesses</h2>
     <div class="grid3">
@@ -196,7 +289,7 @@
   </div>
 </section>
 
-<section class="alt" id="pricing">
+<section id="pricing">
   <div class="wrap">
     <h2>One monthly price, every feature</h2>
     <p class="sub">Choose a plan by the number of people in your office. Gate, store, floor, QC, lab and customer logins are free and unlimited.</p>
@@ -253,47 +346,43 @@
   </div>
 </section>
 
-<section id="app">
+<section id="app" class="app">
   <div class="wrap">
     <h2>Get the app</h2>
     <p class="sub">KaarBook installs straight from your browser, with no app store and nothing to download separately. It then opens in its own window from your home screen, dock or Start menu, and the floor screens keep working when the internet drops.</p>
     <div class="grid2">
-      <div class="card">
-        <h3>Windows</h3>
+      <details><summary>Windows</summary>
         <p class="device">Microsoft Edge or Google Chrome</p>
         <ol class="steps">
           <li>Open KaarBook and sign in.</li>
           <li>Click the install icon at the right of the address bar (a small screen with an arrow), or open the browser menu (⋯ or ⋮) and choose <b>Apps → Install KaarBook</b> (Edge) or <b>Cast, save and share → Install page as app</b> (Chrome).</li>
           <li>Click <b>Install</b>. KaarBook is added to the Start menu; you can pin it to the taskbar.</li>
         </ol>
-      </div>
-      <div class="card">
-        <h3>Mac</h3>
+      </details>
+      <details><summary>Mac</summary>
         <p class="device">Safari (macOS Sonoma or later), or Chrome</p>
         <ol class="steps">
           <li>Open KaarBook in Safari and sign in.</li>
           <li>Choose <b>File → Add to Dock</b>, then <b>Add</b>.</li>
           <li>In Chrome: the install icon in the address bar, then <b>Install</b>.</li>
         </ol>
-      </div>
-      <div class="card">
-        <h3>Android</h3>
+      </details>
+      <details><summary>Android</summary>
         <p class="device">Google Chrome</p>
         <ol class="steps">
           <li>Open KaarBook in Chrome and sign in.</li>
           <li>Tap <b>Install app</b> when it is offered, or open the menu (⋮) and tap <b>Add to Home screen → Install</b>.</li>
           <li>KaarBook appears on your home screen and in your apps.</li>
         </ol>
-      </div>
-      <div class="card">
-        <h3>iPhone and iPad</h3>
+      </details>
+      <details><summary>iPhone and iPad</summary>
         <p class="device">Safari</p>
         <ol class="steps">
           <li>Open KaarBook in Safari and sign in.</li>
           <li>Tap <b>Share</b> (the square with an arrow), then <b>Add to Home Screen</b>.</li>
           <li>Tap <b>Add</b>. KaarBook appears on your home screen.</li>
         </ol>
-      </div>
+      </details>
     </div>
     <p class="center" style="color:var(--muted);margin-top:24px">Inside KaarBook, <b>My account → Install app</b> does the same in one click where the browser allows it.<br>Want to see it first? <a href="https://demo.kaarbook.com" style="color:var(--brand)">Open the live demo</a> (a demo mill with invented data; sign-in details are on its page) and install it the same way.</p>
   </div>
@@ -302,26 +391,19 @@
 <section class="alt" id="faq">
   <div class="wrap faq">
     <h2>Questions</h2>
-    <h3>Is KaarBook only for textile mills?</h3>
-    <p>No. Sales, purchasing, accounts, FBR, payroll and maintenance work for any business. The textile dyeing and processing module is the first industry module; others are on the way.</p>
-    <h3>Who counts as an office user?</h3>
-    <p>Anyone who works in the office screens, such as accounts, sales, purchasing and managers. Gate, store, floor, QC, lab and customer logins are free and unlimited.</p>
-    <h3>Do we need to install anything?</h3>
-    <p>No. KaarBook runs in a web browser on a computer or phone. If you like, you can also <a href="#app" style="color:var(--brand)">install it as an app</a> from the browser, with no app store.</p>
-    <h3>Can my floor staff use it if they don't read English?</h3>
-    <p>Yes. Urdu screens for gate, store and floor staff are included in every plan.</p>
-    <h3>What if the software reads something wrong?</h3>
-    <p>Nothing is saved until a person checks and approves it, and every change is logged.</p>
-    <h3>Can we bring our current stock and customer balances?</h3>
-    <p>Yes. KaarBook has a guided move from SAP, Oracle, Odoo, QuickBooks, Sage, Busy, Tally or Excel: lists, the chart of accounts, the opening trial balance, stock, unpaid bills and open orders, a practice run first, and a reconciliation the owner signs off.</p>
-    <h3>Is our data shared with anyone?</h3>
-    <p>No. Each company's data is separate and private.</p>
+    <details><summary>Is KaarBook only for textile mills?</summary><p>No. Sales, purchasing, accounts, FBR, payroll and maintenance work for any business. The textile dyeing and processing module is the first industry module; others are on the way.</p></details>
+    <details><summary>Who counts as an office user?</summary><p>Anyone who works in the office screens, such as accounts, sales, purchasing and managers. Gate, store, floor, QC, lab and customer logins are free and unlimited.</p></details>
+    <details><summary>Do we need to install anything?</summary><p>No. KaarBook runs in a web browser on a computer or phone. If you like, you can also <a href="#app" style="color:var(--brand)">install it as an app</a> from the browser, with no app store.</p></details>
+    <details><summary>Can my floor staff use it if they don't read English?</summary><p>Yes. Urdu screens for gate, store and floor staff are included in every plan.</p></details>
+    <details><summary>What if the software reads something wrong?</summary><p>Nothing is saved until a person checks and approves it, and every change is logged.</p></details>
+    <details><summary>Can we bring our current stock and customer balances?</summary><p>Yes. KaarBook has a guided move from SAP, Oracle, Odoo, QuickBooks, Sage, Busy, Tally or Excel: lists, the chart of accounts, the opening trial balance, stock, unpaid bills and open orders, a practice run first, and a reconciliation the owner signs off.</p></details>
+    <details><summary>Is our data shared with anyone?</summary><p>No. Each company's data is separate and private.</p></details>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    KaarBook · ERP for Pakistani businesses · <a href="mailto:info@kaarbook.com">info@kaarbook.com</a> · Pakistan<br>
+    KaarBook · ERP for Pakistani mills · <a href="mailto:sales@kaarbook.com">sales@kaarbook.com</a> · <a href="mailto:info@kaarbook.com">info@kaarbook.com</a> · Pakistan<br>
     © 2026 KaarBook
   </div>
 </footer>
